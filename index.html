@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Convertiseur de devises</title>
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body class="bg-black">
+    <div class="flex justify-center items-center h-screen">
+      <form
+        class="rounded-lg shadow p-4 duration-300 hover:bg-green-950 text-white bg-white/10 backdrop-blur-lg border border-green-500/30"
+      >
+        <h1 class="text-center text-white text-3xl font-extrabold font-mono">
+          Bienvenue Sur Notre Convertiseur De Devises
+        </h1>
+        <p class="text-white text-2xl mt-10 mb-10 font-thin">
+          Quelle est votre devise ?
+        </p>
+        <select name="devises" id="devdep" class="">
+          <option value="XOF">XOF</option>
+          <option value="EUR">EUR</option>
+          <option value="USD">USD</option>
+        </select>
+
+        <p class="text-white text-2xl mt-10 mb-10 font-thin">
+          Quelle est votre devise de change ?
+        </p>
+        <select name="devises" id="devarr">
+          <option value="XOF">XOF</option>
+          <option value="EUR">EUR</option>
+          <option value="USD">USD</option>
+        </select>
+        <br /><br />
+        <label class="text-lg text-white font-thin text-center"
+          >Entrer le montant :
+        </label>
+        <input
+          type="number"
+          id="montant"
+          class="rounded-lg outline-white border-2 px-3 py-4"
+        />
+        <button
+          id="monbouton"
+          class="my-10 block rounded text-white bg-blue-600 px-3 py-1 cursor-pointer duration-300 hover:bg-black"
+        >
+          Envoyer
+        </button>
+
+        <p id="result" class="text-center text-red-500 text-2xl">...</p>
+      </form>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
